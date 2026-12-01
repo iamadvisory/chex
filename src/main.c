@@ -32,10 +32,13 @@ int main(int argc, char *argv[]) {
     edit(file, argv[2]);
     fclose(file);
   } else if (strcmp(argv[1], "--help") == 0) {
-    printf("Usage: %s -<arg> <file>\n", argv[0]);
+    printf("Usage: %s -e|-d <file>\n", argv[0]);
     printf("Args: -d (dump), -e (edit)\n");
+  } else if (strcmp(argv[1], "--version")) {
+      printf("v0.1\n");
+      printf("MIT LICENSE\n");
   } else {
-    printf("Unknown argument: %s", argv[1]);
+    printf("Unknown argument: %s\n", argv[1]);
     return 1;
   }
 
